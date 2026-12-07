@@ -2,7 +2,7 @@
 
 An open-source GPS bike computer built around my own custom 4-layer ESP32-S3 PCB, with offline street maps, ride logging and an Android companion app.
 
-<img width="1126" height="2000" alt="WhatsApp Image 2026-12-07 at 23 14 30" src="https://github.com/user-attachments/assets/1de08873-5be6-4005-8671-bc129f98cb37" />
+<img width="1126" height="1162" alt="733110315-1de08873-5be6-4005-8671-bc129f98cb37" src="https://github.com/user-attachments/assets/c2a01de6-a844-4673-9c56-e6ad95d74d56" />
 
 ## Features
 
@@ -38,9 +38,8 @@ An open-source GPS bike computer built around my own custom 4-layer ESP32-S3 PCB
 
 The board is a 4-layer PCB designed in KiCad, with a solid ground plane. The ESP32-S3, flash and PSRAM are placed directly on it rather than using a WROOM module, to keep it compact. It has stitching and thermal vias and a keep-out area under the antenna, and was checked against JLCPCB's design rules.
 
-<img width="1126" height="2000" alt="WhatsApp Image 2026-12-07 at 23 14 30" src="https://github.com/user-attachments/assets/c54cb2d0-eab5-4ef7-9a6b-994e9ebe48e9" />
-<img width="1126" height="2000" alt="2-12-07 at 23 14 30" src="https://github.com/user-attachments/assets/a052846b-302b-4e7c-bcad-ed81241dd27a" />
-
+<img width="1126" height="1073" alt="733115262-c54cb2d0-eab5-4ef7-9a6b-994e9ebe48e9" src="https://github.com/user-attachments/assets/1b7a3f2b-fd0e-446b-bbf5-2baf5f94787d" />
+<img width="625" height="982" alt="733115293-a052846b-302b-4e7c-bcad-ed81241dd27a" src="https://github.com/user-attachments/assets/a2538607-5f6c-41ae-a97f-2b395d3cb36e" />
 
 ### Pin mapping
 
@@ -109,8 +108,7 @@ An app with two buttons:
 
 It's a native Android WebView app, built without Gradle. The APK is in [Releases](../../releases).
 
-<img width="1126" height="2000" alt="3" src="https://github.com/user-attachments/assets/2ea2b870-d26d-4235-bd73-71bdcc0ee071" />
-<img width="945" height="2048" alt="WhatsAp44444p Image 2026-12-07 at 23 14 30" src="https://github.com/user-attachments/assets/d1040300-138d-4f22-a8b2-84d7cbe28db7" />
+<img width="1115" height="1000" alt="733116387-2ea2b870-d26d-4235-bd73-71bdcc0ee071" src="https://github.com/user-attachments/assets/244235dd-2416-44b8-bfa8-978d7a8ef0ee" />
 
 ## Repository layout
 
