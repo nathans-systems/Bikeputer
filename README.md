@@ -85,15 +85,7 @@ To flash, plug in USB-C and press Upload in PlatformIO. If the board doesn't sho
 
 ## Street maps
 
-The SD card map is built from an OpenStreetMap extract by `tools/build_map.py`. It turns the extract into a single pack file with three zoom levels of vector tiles, which the bikeputer draws itself.
-
-```bash
-pip install osmium shapely numpy
-# download e.g. ireland-and-northern-ireland-latest.osm.pbf from Geofabrik
-python tools/build_map.py ireland-and-northern-ireland-latest.osm.pbf ireland.bpm
-```
-
-Copy the result to the SD card as `map/ireland.bpm`. All of Ireland comes to about 190 MB.
+The SD card map is built from an OpenStreetMap, It turns the extract into a single pack file with three zoom levels of vector tiles, which the bikeputer draws itself.
 
 ## Android app
 
