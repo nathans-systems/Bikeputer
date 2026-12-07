@@ -101,13 +101,3 @@ An app with two buttons:
 It's a native Android WebView app, built without Gradle. The APK is in [Releases](../../releases).
 
 <img width="1115" height="1000" alt="733116387-2ea2b870-d26d-4235-bd73-71bdcc0ee071" src="https://github.com/user-attachments/assets/244235dd-2416-44b8-bfa8-978d7a8ef0ee" />
-
-## Repository layout
-
-```
-firmware/     PlatformIO project (src/, platformio.ini)
-app/          Android app (Java + web UI in assets/)
-tools/        build_map.py (OpenStreetMap -> SD card map pack)
-hardware/     KiCad project, schematic PDF, Gerbers
-images/       Photos and screenshots for this README
-```
